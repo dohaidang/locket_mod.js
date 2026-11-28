@@ -1,0 +1,53 @@
+{
+  "name": "@dohaidang/locket_mod.js",
+  "version": "0.0.3",
+  "description": "Modified fork of locket.js (by Hmk8386) - unofficial Node.js SDK client for Locket Camera",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "lib/",
+    "caption_presets.json"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node --test tests/*.js",
+    "lint": "node --check index.js && node --check lib/**/*.js",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "locket",
+    "locket-camera",
+    "locket-api",
+    "locketjs",
+    "ios-client",
+    "reverse-engineered"
+  ],
+  "author": "dohaidang (https://github.com/dohaidang)",
+  "contributors": [
+    "Hmk8386 (original author of locket.js, https://github.com/hmk8386)",
+    "huuhieu17 (https://github.com/huuhieu17)"
+  ],
+  "homepage": "https://github.com/dohaidang/locket_mod.js#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dohaidang/locket_mod.js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dohaidang/locket_mod.js/issues"
+  },
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "dependencies": {
+    "sharp": "^0.33.5",
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "allowScripts": {
+    "sharp@0.33.5": true
+  }
+}
