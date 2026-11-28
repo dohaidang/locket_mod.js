@@ -442,7 +442,7 @@ python examples/vi/interactive_demo.py
 
 ## 11. Bản quyền & giấy phép
 
-Bản quyền © 2026 **dohaidang** — bản sửa từ [locket.js](https://github.com/hmk8386/locket.js) © 2026 **Hmk8386**. Tất cả các quyền được bảo lưu.
+Bản quyền © 2026 **dohaidang**. Tất cả các quyền được bảo lưu.
 
 Dự án được phân phối chính thức theo giấy phép [PolyForm Noncommercial License 1.0.0](../LICENSE).
 Mọi đóng góp và báo lỗi xin gửi về [GitHub Issues](https://github.com/dohaidang/locket_mod.js/issues).

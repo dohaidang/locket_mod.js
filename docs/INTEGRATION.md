@@ -442,7 +442,7 @@ python examples/en/interactive_demo.py
 
 ## 11. Copyright & license
 
-Copyright © 2026 **dohaidang** — modified from [locket.js](https://github.com/hmk8386/locket.js) © 2026 **Hmk8386**. All rights reserved.
+Copyright © 2026 **dohaidang**. All rights reserved.
 
 Released under the [PolyForm Noncommercial License 1.0.0](../LICENSE).
 Contributions, feedback, and issue reports are welcome on [GitHub Issues](https://github.com/dohaidang/locket_mod.js/issues).

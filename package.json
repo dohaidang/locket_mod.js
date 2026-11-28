@@ -1,7 +1,7 @@
 {
   "name": "@dohaidang/locket_mod.js",
   "version": "0.0.3",
-  "description": "Modified fork of locket.js (by Hmk8386) - unofficial Node.js SDK client for Locket Camera",
+  "description": "Unofficial Node.js SDK client for Locket Camera",
   "main": "index.js",
   "types": "index.d.ts",
   "files": [
@@ -27,10 +27,6 @@
     "reverse-engineered"
   ],
   "author": "dohaidang (https://github.com/dohaidang)",
-  "contributors": [
-    "Hmk8386 (original author of locket.js, https://github.com/hmk8386)",
-    "huuhieu17 (https://github.com/huuhieu17)"
-  ],
   "homepage": "https://github.com/dohaidang/locket_mod.js#readme",
   "repository": {
     "type": "git",

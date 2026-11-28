@@ -285,6 +285,4 @@ The login test is skipped unless `LOCKET_EMAIL` and `LOCKET_PASSWORD` are set.
 
 [PolyForm Noncommercial License 1.0.0](LICENSE): free to use, modify and share for **noncommercial** purposes only.
 
-This project is a modified version of [locket.js](https://github.com/hmk8386/locket.js).
-
 Required Notice: Copyright Hmk8386 (https://github.com/hmk8386)

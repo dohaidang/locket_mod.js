@@ -10,7 +10,7 @@
 | **Script mẫu chạy được ngay** | [examples/vi/](../examples/vi/) (VI) · [examples/en/](../examples/en/) (EN) |
 | **Bản tiếng Anh (Bản chính)** | [FEATURES.md](FEATURES.md) |
 
-> **Phiên bản**: 0.0.1 · **Gói npm**: [locket_mod.js](https://www.npmjs.com/package/@dohaidang/locket_mod.js) · **Tác giả**: dohaidang (gốc: Hmk8386) · **Giấy phép**: PolyForm-Noncommercial-1.0.0
+> **Phiên bản**: 0.0.1 · **Gói npm**: [locket_mod.js](https://www.npmjs.com/package/@dohaidang/locket_mod.js) · **Tác giả**: dohaidang · **Giấy phép**: PolyForm-Noncommercial-1.0.0
 
 
 ## Mục lục
@@ -284,7 +284,7 @@ npm publish
 
 ## Bản quyền & giấy phép
 
-Bản quyền © 2026 **dohaidang** — bản sửa từ [locket.js](https://github.com/hmk8386/locket.js) © 2026 **Hmk8386**. Tất cả các quyền được bảo lưu.
+Bản quyền © 2026 **dohaidang**. Tất cả các quyền được bảo lưu.
 
 Phát hành theo giấy phép [PolyForm Noncommercial License 1.0.0](../LICENSE).
 

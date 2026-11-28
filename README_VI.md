@@ -1,9 +1,5 @@
 ﻿# locket_mod.js - SDK Node.js không chính thức dành cho Locket Camera
 
-> Bản sửa đổi, phân phối lại phi thương mại từ [locket.js](https://github.com/hmk8386/locket.js) của Hmk8386.
->
-> Required Notice: Copyright Hmk8386 (https://github.com/hmk8386)
-
 <p align="center">
  <b>Thư viện client Node.js không chính thức dành cho Locket Camera</b>
 </p>
@@ -46,7 +42,6 @@
 - [Xử lý lỗi](#-xử-lý-lỗi)
 - [Ví dụ mẫu (examples)](#-ví-dụ-mẫu-examples)
 - [Tiếp theo](#-tiếp-theo)
-- [Đóng góp](#-đóng-góp)
 - [Bản quyền & giấy phép](#-bản-quyền--giấy-phép)
 - [Tuyên bố miễn trừ trách nhiệm](#-tuyên-bố-miễn-trừ-trách-nhiệm)
 
@@ -281,29 +276,12 @@ python examples/vi/interactive_demo.py
 
 ---
 
-## Đóng góp
-
-Mọi đóng góp, báo lỗi và yêu cầu tính năng đều được chào đón!
-
-1. Fork project.
-2. Tạo Feature Branch (`git checkout -b feature/TinhNangMoi`).
-3. Commit (`git commit -m 'feat: thêm tính năng mới'`).
-4. Push (`git push origin feature/TinhNangMoi`).
-5. Tạo Pull Request.
-
----
-
-> *Mọi sự ủng hộ dù nhỏ nhất cũng là nguồn động viên rất lớn để duy trì và cập nhật dự án. Cảm ơn các bạn rất nhiều! *
-
----
-
 ## Bản quyền & giấy phép
 
-Bản quyền © 2026 **dohaidang** — bản sửa từ [locket.js](https://github.com/hmk8386/locket.js) © 2026 **Hmk8386**.
+Bản quyền © 2026 **dohaidang**.
 
 Phát hành theo giấy phép **PolyForm Noncommercial License 1.0.0**. Xem file [`LICENSE`](https://github.com/dohaidang/locket_mod.js/blob/main/LICENSE) để biết thêm chi tiết.
 
-Được sự đồng ý của chủ dự án gốc [LocketLam](https://github.com/leanhminh2104/locketlam), mình đã port dự án sang Node.js để cho ai không dung Python hoặc muốn dung Node.js.
 ---
 
 ## Tuyên bố miễn trừ trách nhiệm

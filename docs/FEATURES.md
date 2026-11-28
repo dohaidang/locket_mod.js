@@ -10,7 +10,7 @@
 | **Complete runnable scripts** | [examples/en/](../examples/en/) (EN) · [examples/vi/](../examples/vi/) (VI) |
 | **Vietnamese version of this catalog** | [FEATURES_VI.md](FEATURES_VI.md) |
 
-> **Version**: 0.0.1 · **Package**: [locket_mod.js](https://www.npmjs.com/package/@dohaidang/locket_mod.js) · **Author**: dohaidang (original: Hmk8386) · **License**: PolyForm-Noncommercial-1.0.0
+> **Version**: 0.0.1 · **Package**: [locket_mod.js](https://www.npmjs.com/package/@dohaidang/locket_mod.js) · **Author**: dohaidang · **License**: PolyForm-Noncommercial-1.0.0
 
 ---
 
@@ -250,7 +250,7 @@ npm publish
 
 ## Copyright & license
 
-Copyright © 2026 **dohaidang** — modified from [locket.js](https://github.com/hmk8386/locket.js) © 2026 **Hmk8386**. All rights reserved.
+Copyright © 2026 **dohaidang**. All rights reserved.
 
 Distributed under the [PolyForm Noncommercial License 1.0.0](../LICENSE).
 
