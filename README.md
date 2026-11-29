@@ -36,7 +36,7 @@
 | **Node.js** | 18 or newer (uses the built-in `fetch`) |
 | **sharp** | installed automatically, used to convert images to WebP |
 | **ws** | installed automatically, only needed for real-time chat |
-| **ffmpeg** | *optional*, must be on your `PATH` to post videos (thumbnail extraction + compression) |
+| **ffmpeg** | *optional*, needed to post videos (thumbnail extraction + compression). Must be on your `PATH`, or set the `FFMPEG_PATH` environment variable. Without it, posting a video throws a clear error. For a video under 6 MB you can skip ffmpeg by passing your own thumbnail: `post({ video, image })`. |
 
 On Windows you can get ffmpeg with `winget install Gyan.FFmpeg`; on macOS with `brew install ffmpeg`.
 
