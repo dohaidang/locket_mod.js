@@ -1,6 +1,6 @@
 {
   "name": "@dohaidang/locket_mod.js",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "description": "Unofficial Node.js SDK client for Locket Camera",
   "main": "index.js",
   "types": "index.d.ts",
@@ -15,7 +15,7 @@
   },
   "scripts": {
     "test": "node --test tests/*.js",
-    "lint": "node --check index.js && node --check lib/**/*.js",
+    "lint": "node scripts/lint.js",
     "prepublishOnly": "npm test"
   },
   "keywords": [

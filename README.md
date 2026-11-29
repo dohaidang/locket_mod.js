@@ -81,7 +81,7 @@ LOCKET_EMAIL=you@example.com LOCKET_PASSWORD=... node app.js
 After `login()`, the client writes a JSON file at `sessionPath` containing your Firebase tokens and the emulated device. On the next run it loads that file and skips logging in. The `idToken` (valid about one hour) is refreshed automatically when it has less than a minute left.
 
 > [!CAUTION]
-> The session file is effectively your logged-in account. **Never commit it.** This repo's `.gitignore` only ignores names matching `*.session.json`, so name it e.g. `my.session.json`.
+> The session file is effectively your logged-in account. **Never commit it.** This repo's `.gitignore` ignores `*.session.json`, `locket.js_session.json` and `session.json`; if you use another name, add it to your own `.gitignore`.
 
 The client also keeps two small helper files next to the session file: `my_moments_<uid>.json` (moments you posted) and `chat_history.json` (a local message cache).
 
